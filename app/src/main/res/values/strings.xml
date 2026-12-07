@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Daily Adhkar</string>
+    <string name="tab_morning">Morning</string>
+    <string name="tab_evening">Evening</string>
+    <string name="morning_subtitle">Adhkar al-Sabah • After Fajr until Sunrise</string>
+    <string name="evening_subtitle">Adhkar al-Masa • After Asr until Sunset</string>
+    <string name="progress_summary">%1$d of %2$d completed</string>
+    <string name="all_completed_title">Session Complete</string>
+    <string name="all_completed_subtitle">May your heart find tranquility and remembrance today.</string>
+    <string name="tap_to_count">Tap to count</string>
+    <string name="completed_label">Done</string>
+    <string name="reset_item_cd">Reset counter for %1$s</string>
+    <string name="reset_session_cd">Reset all counters in %1$s</string>
+    <string name="reset_dialog_title">Reset %1$s Adhkar?</string>
+    <string name="reset_dialog_body">This will restore every %1$s remembrance counter back to its starting count.</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_previous">Previous</string>
+    <string name="action_next">Next</string>
+    <string name="display_options_cd">Display options</string>
+    <string name="toggle_transliteration">Show Transliteration</string>
+    <string name="toggle_translation">Show Translation</string>
+    <string name="toggle_haptics">Haptic Tap Feedback</string>
+    <string name="remaining_of_target">%1$d remaining of %2$d</string>
+    <string name="tap_anywhere_hint">Tap the circle to count down</string>
+    <string name="completed_check_cd">Completed</string>
+    <string name="open_focus_cd">Open focused recitation view for %1$s</string>
+    <string name="banner_morning_cd">Calm morning botanical arch illustration</string>
+    <string name="banner_evening_cd">Calm evening crescent and olive branch illustration</string>
+</resources>

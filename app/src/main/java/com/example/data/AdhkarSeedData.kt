@@ -1,0 +1,408 @@
+package com.example.data
+
+object AdhkarSeedData {
+
+    fun buildInitialAdhkar(): List<AdhkarEntity> = morningAdhkar() + eveningAdhkar()
+
+    private fun morningAdhkar(): List<AdhkarEntity> = listOf(
+        AdhkarEntity(
+            id = "morning_ayat_kursi",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 1,
+            title = "Ayat al-Kursi",
+            arabicText = "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+            transliteration = "Allahu la ilaha illa Huwal-Hayyul-Qayyum. La ta'khudhuhu sinatun wa la nawm. Lahu ma fis-samawati wa ma fil-ard. Man dhal-ladhi yashfa'u 'indahu illa bi-idhnih. Ya'lamu ma bayna aydihim wa ma khalfahum, wa la yuhituna bishay'in min 'ilmihi illa bima sha'. Wasi'a Kursiyyuhus-samawati wal-ard, wa la ya'uduhu hifdhuhuma, wa Huwal-'Aliyyul-'Adhim.",
+            translation = "Allah — there is no deity except Him, the Ever-Living, the Sustainer of existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and on the earth. His Throne extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
+            reference = "Surah Al-Baqarah 2:255",
+            targetCount = 1,
+            remainingCount = 1
+        ),
+        AdhkarEntity(
+            id = "morning_ikhlas",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 2,
+            title = "Surah Al-Ikhlas",
+            arabicText = "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+            transliteration = "Qul Huwa Allahu Ahad. Allahus-Samad. Lam yalid wa lam yulad. Wa lam yakun lahu kufuwan ahad.",
+            translation = "Say, 'He is Allah, Who is One. Allah, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent.'",
+            reference = "Surah Al-Ikhlas 112 • 3x",
+            targetCount = 3,
+            remainingCount = 3
+        ),
+        AdhkarEntity(
+            id = "morning_falaq",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 3,
+            title = "Surah Al-Falaq",
+            arabicText = "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+            transliteration = "Qul a'udhu bi-Rabbil-falaq. Min sharri ma khalaq. Wa min sharri ghasiqin idha waqab. Wa min sharrin-naffathati fil-'uqad. Wa min sharri hasidin idha hasad.",
+            translation = "Say, 'I seek refuge in the Lord of daybreak, from the evil of that which He created, from the evil of darkness when it settles, and from the evil of an envier when he envies.'",
+            reference = "Surah Al-Falaq 113 • 3x",
+            targetCount = 3,
+            remainingCount = 3
+        ),
+        AdhkarEntity(
+            id = "morning_nas",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 4,
+            title = "Surah An-Nas",
+            arabicText = "قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ",
+            transliteration = "Qul a'udhu bi-Rabbin-nas. Malikin-nas. Ilahin-nas. Min sharril-waswasil-khannas. Alladhi yuwaswisu fi sudurin-nas. Minal-jinnati wan-nas.",
+            translation = "Say, 'I seek refuge in the Lord of mankind, the Sovereign of mankind, the God of mankind, from the evil of the retreating whisperer who whispers into the breasts of mankind.'",
+            reference = "Surah An-Nas 114 • 3x",
+            targetCount = 3,
+            remainingCount = 3
+        ),
+        AdhkarEntity(
+            id = "morning_asbahna",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 5,
+            title = "Morning Sovereignty & Praise",
+            arabicText = "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+            transliteration = "Asbahna wa asbahal-mulku lillah, wal-hamdu lillah. La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in Qadir.",
+            translation = "We have reached the morning and at this very time all sovereignty belongs to Allah, and all praise is for Allah. None has the right to be worshipped except Allah alone; to Him belongs all sovereignty and praise, and He is over all things omnipotent.",
+            reference = "Sahih Muslim 2723",
+            targetCount = 1,
+            remainingCount = 1
+        ),
+        AdhkarEntity(
+            id = "morning_bika_asbahna",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 6,
+            title = "Entering the Morning by Allah",
+            arabicText = "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ",
+            transliteration = "Allahumma bika asbahna, wa bika amsayna, wa bika nahya, wa bika namutu, wa ilaykan-nushur.",
+            translation = "O Allah, by Your leave we have reached the morning and by Your leave we have reached the evening, by Your leave we live and die, and unto You is our resurrection.",
+            reference = "At-Tirmidhi 3391",
+            targetCount = 1,
+            remainingCount = 1
+        ),
+        AdhkarEntity(
+            id = "morning_sayyidul_istighfar",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 7,
+            title = "Sayyidul Istighfar",
+            arabicText = "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+            transliteration = "Allahumma Anta Rabbi la ilaha illa Ant, khalaqtani wa ana 'abduk, wa ana 'ala 'ahdika wa wa'dika mastata't. A'udhu bika min sharri ma sana't, abu'u laka bini'matika 'alayya, wa abu'u bidhanbi faghfir li fa-innahu la yaghfirudh-dhunuba illa Ant.",
+            translation = "O Allah, You are my Lord; none has the right to be worshipped except You. You created me and I am Your servant, and I abide to Your covenant as best I can. I seek refuge in You from the evil of what I have done. Forgive me, for none forgives sins except You.",
+            reference = "Sahih al-Bukhari 6306",
+            targetCount = 1,
+            remainingCount = 1
+        ),
+        AdhkarEntity(
+            id = "morning_raditu",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 8,
+            title = "Contentment in Faith",
+            arabicText = "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا",
+            transliteration = "Raditu billahi Rabban, wa bil-Islami dinan, wa bi-Muhammadin sallallahu 'alayhi wa sallama nabiyya.",
+            translation = "I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad (peace and blessings be upon him) as my Prophet.",
+            reference = "Abu Dawud 5072 • 3x",
+            targetCount = 3,
+            remainingCount = 3
+        ),
+        AdhkarEntity(
+            id = "morning_bismillah_protection",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 9,
+            title = "Protection in Allah's Name",
+            arabicText = "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+            transliteration = "Bismillahilladhi la yadurru ma'asmihi shay'un fil-ardi wa la fis-sama'i wa Huwas-Sami'ul-'Alim.",
+            translation = "In the name of Allah, with whose name nothing on earth or in the heavens can cause harm, and He is the All-Hearing, the All-Knowing.",
+            reference = "Abu Dawud 5088 • 3x",
+            targetCount = 3,
+            remainingCount = 3
+        ),
+        AdhkarEntity(
+            id = "morning_hasbiyallah",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 10,
+            title = "Sufficiency of Allah",
+            arabicText = "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+            transliteration = "Hasbiyallahu la ilaha illa Huwa, 'alayhi tawakkaltu wa Huwa Rabbul-'Arshil-'Adhim.",
+            translation = "Allah is sufficient for me. There is no deity except Him; upon Him I rely, and He is the Lord of the Mighty Throne.",
+            reference = "Abu Dawud 5081 • 7x",
+            targetCount = 7,
+            remainingCount = 7
+        ),
+        AdhkarEntity(
+            id = "morning_tahlil_10",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 11,
+            title = "Declaration of Oneness",
+            arabicText = "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+            transliteration = "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu, wa Huwa 'ala kulli shay'in Qadir.",
+            translation = "None has the right to be worshipped except Allah alone, without partner; to Him belongs all sovereignty and praise, and He is over all things omnipotent.",
+            reference = "Abu Dawud 5077 • 10x",
+            targetCount = 10,
+            remainingCount = 10
+        ),
+        AdhkarEntity(
+            id = "morning_subhanallah_33",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 12,
+            title = "Tasbih — SubhanAllah",
+            arabicText = "سُبْحَانَ اللَّهِ",
+            transliteration = "SubhanAllah",
+            translation = "Glory be to Allah, far removed from every imperfection.",
+            reference = "Tasbih • 33x",
+            targetCount = 33,
+            remainingCount = 33
+        ),
+        AdhkarEntity(
+            id = "morning_alhamdulillah_33",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 13,
+            title = "Tahmid — Alhamdulillah",
+            arabicText = "الْحَمْدُ لِلَّهِ",
+            transliteration = "Alhamdulillah",
+            translation = "All praise and gratitude belong solely to Allah.",
+            reference = "Tahmid • 33x",
+            targetCount = 33,
+            remainingCount = 33
+        ),
+        AdhkarEntity(
+            id = "morning_allahuakbar_33",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 14,
+            title = "Takbir — Allahu Akbar",
+            arabicText = "اللَّهُ أَكْبَرُ",
+            transliteration = "Allahu Akbar",
+            translation = "Allah is the Greatest above all things.",
+            reference = "Takbir • 33x",
+            targetCount = 33,
+            remainingCount = 33
+        ),
+        AdhkarEntity(
+            id = "morning_subhanallahi_100",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 15,
+            title = "Glorification & Praise",
+            arabicText = "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+            transliteration = "SubhanAllahi wa bihamdihi",
+            translation = "Glory be to Allah and praise Him.",
+            reference = "Sahih Muslim 2692 • 100x",
+            targetCount = 100,
+            remainingCount = 100
+        ),
+        AdhkarEntity(
+            id = "morning_istighfar_100",
+            period = AdhkarPeriod.MORNING.name,
+            sortOrder = 16,
+            title = "Seeking Forgiveness",
+            arabicText = "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
+            transliteration = "Astaghfirullaha wa atubu ilayh",
+            translation = "I seek Allah's forgiveness and turn to Him in repentance.",
+            reference = "Sahih al-Bukhari 6307 • 100x",
+            targetCount = 100,
+            remainingCount = 100
+        )
+    )
+
+    private fun eveningAdhkar(): List<AdhkarEntity> = listOf(
+        AdhkarEntity(
+            id = "evening_ayat_kursi",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 1,
+            title = "Ayat al-Kursi",
+            arabicText = "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+            transliteration = "Allahu la ilaha illa Huwal-Hayyul-Qayyum. La ta'khudhuhu sinatun wa la nawm. Lahu ma fis-samawati wa ma fil-ard. Man dhal-ladhi yashfa'u 'indahu illa bi-idhnih. Ya'lamu ma bayna aydihim wa ma khalfahum, wa la yuhituna bishay'in min 'ilmihi illa bima sha'. Wasi'a Kursiyyuhus-samawati wal-ard, wa la ya'uduhu hifdhuhuma, wa Huwal-'Aliyyul-'Adhim.",
+            translation = "Allah — there is no deity except Him, the Ever-Living, the Sustainer of existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and on the earth. His Throne extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
+            reference = "Surah Al-Baqarah 2:255",
+            targetCount = 1,
+            remainingCount = 1
+        ),
+        AdhkarEntity(
+            id = "evening_ikhlas",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 2,
+            title = "Surah Al-Ikhlas",
+            arabicText = "قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+            transliteration = "Qul Huwa Allahu Ahad. Allahus-Samad. Lam yalid wa lam yulad. Wa lam yakun lahu kufuwan ahad.",
+            translation = "Say, 'He is Allah, Who is One. Allah, the Eternal Refuge. He neither begets nor is born, nor is there to Him any equivalent.'",
+            reference = "Surah Al-Ikhlas 112 • 3x",
+            targetCount = 3,
+            remainingCount = 3
+        ),
+        AdhkarEntity(
+            id = "evening_falaq",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 3,
+            title = "Surah Al-Falaq",
+            arabicText = "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+            transliteration = "Qul a'udhu bi-Rabbil-falaq. Min sharri ma khalaq. Wa min sharri ghasiqin idha waqab. Wa min sharrin-naffathati fil-'uqad. Wa min sharri hasidin idha hasad.",
+            translation = "Say, 'I seek refuge in the Lord of daybreak, from the evil of that which He created, from the evil of darkness when it settles, and from the evil of an envier when he envies.'",
+            reference = "Surah Al-Falaq 113 • 3x",
+            targetCount = 3,
+            remainingCount = 3
+        ),
+        AdhkarEntity(
+            id = "evening_nas",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 4,
+            title = "Surah An-Nas",
+            arabicText = "قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ",
+            transliteration = "Qul a'udhu bi-Rabbin-nas. Malikin-nas. Ilahin-nas. Min sharril-waswasil-khannas. Alladhi yuwaswisu fi sudurin-nas. Minal-jinnati wan-nas.",
+            translation = "Say, 'I seek refuge in the Lord of mankind, the Sovereign of mankind, the God of mankind, from the evil of the retreating whisperer who whispers into the breasts of mankind.'",
+            reference = "Surah An-Nas 114 • 3x",
+            targetCount = 3,
+            remainingCount = 3
+        ),
+        AdhkarEntity(
+            id = "evening_amsayna",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 5,
+            title = "Evening Sovereignty & Praise",
+            arabicText = "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+            transliteration = "Amsayna wa amsal-mulku lillah, wal-hamdu lillah. La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in Qadir.",
+            translation = "We have reached the evening and at this very time all sovereignty belongs to Allah, and all praise is for Allah. None has the right to be worshipped except Allah alone; to Him belongs all sovereignty and praise, and He is over all things omnipotent.",
+            reference = "Sahih Muslim 2723",
+            targetCount = 1,
+            remainingCount = 1
+        ),
+        AdhkarEntity(
+            id = "evening_bika_amsayna",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 6,
+            title = "Entering the Evening by Allah",
+            arabicText = "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ",
+            transliteration = "Allahumma bika amsayna, wa bika asbahna, wa bika nahya, wa bika namutu, wa ilaykal-masir.",
+            translation = "O Allah, by Your leave we have reached the evening and by Your leave we have reached the morning, by Your leave we live and die, and unto You is our final return.",
+            reference = "At-Tirmidhi 3391",
+            targetCount = 1,
+            remainingCount = 1
+        ),
+        AdhkarEntity(
+            id = "evening_sayyidul_istighfar",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 7,
+            title = "Sayyidul Istighfar",
+            arabicText = "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+            transliteration = "Allahumma Anta Rabbi la ilaha illa Ant, khalaqtani wa ana 'abduk, wa ana 'ala 'ahdika wa wa'dika mastata't. A'udhu bika min sharri ma sana't, abu'u laka bini'matika 'alayya, wa abu'u bidhanbi faghfir li fa-innahu la yaghfirudh-dhunuba illa Ant.",
+            translation = "O Allah, You are my Lord; none has the right to be worshipped except You. You created me and I am Your servant, and I abide to Your covenant as best I can. I seek refuge in You from the evil of what I have done. Forgive me, for none forgives sins except You.",
+            reference = "Sahih al-Bukhari 6306",
+            targetCount = 1,
+            remainingCount = 1
+        ),
+        AdhkarEntity(
+            id = "evening_kalimatillah",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 8,
+            title = "Refuge in Allah's Perfect Words",
+            arabicText = "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+            transliteration = "A'udhu bikalimatillahit-tammati min sharri ma khalaq.",
+            translation = "I seek refuge in the perfect words of Allah from the evil of what He has created.",
+            reference = "Sahih Muslim 2709 • 3x",
+            targetCount = 3,
+            remainingCount = 3
+        ),
+        AdhkarEntity(
+            id = "evening_raditu",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 9,
+            title = "Contentment in Faith",
+            arabicText = "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا",
+            transliteration = "Raditu billahi Rabban, wa bil-Islami dinan, wa bi-Muhammadin sallallahu 'alayhi wa sallama nabiyya.",
+            translation = "I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad (peace and blessings be upon him) as my Prophet.",
+            reference = "Abu Dawud 5072 • 3x",
+            targetCount = 3,
+            remainingCount = 3
+        ),
+        AdhkarEntity(
+            id = "evening_bismillah_protection",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 10,
+            title = "Protection in Allah's Name",
+            arabicText = "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+            transliteration = "Bismillahilladhi la yadurru ma'asmihi shay'un fil-ardi wa la fis-sama'i wa Huwas-Sami'ul-'Alim.",
+            translation = "In the name of Allah, with whose name nothing on earth or in the heavens can cause harm, and He is the All-Hearing, the All-Knowing.",
+            reference = "Abu Dawud 5088 • 3x",
+            targetCount = 3,
+            remainingCount = 3
+        ),
+        AdhkarEntity(
+            id = "evening_hasbiyallah",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 11,
+            title = "Sufficiency of Allah",
+            arabicText = "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+            transliteration = "Hasbiyallahu la ilaha illa Huwa, 'alayhi tawakkaltu wa Huwa Rabbul-'Arshil-'Adhim.",
+            translation = "Allah is sufficient for me. There is no deity except Him; upon Him I rely, and He is the Lord of the Mighty Throne.",
+            reference = "Abu Dawud 5081 • 7x",
+            targetCount = 7,
+            remainingCount = 7
+        ),
+        AdhkarEntity(
+            id = "evening_tahlil_10",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 12,
+            title = "Declaration of Oneness",
+            arabicText = "لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+            transliteration = "La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu, wa Huwa 'ala kulli shay'in Qadir.",
+            translation = "None has the right to be worshipped except Allah alone, without partner; to Him belongs all sovereignty and praise, and He is over all things omnipotent.",
+            reference = "Abu Dawud 5077 • 10x",
+            targetCount = 10,
+            remainingCount = 10
+        ),
+        AdhkarEntity(
+            id = "evening_subhanallah_33",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 13,
+            title = "Tasbih — SubhanAllah",
+            arabicText = "سُبْحَانَ اللَّهِ",
+            transliteration = "SubhanAllah",
+            translation = "Glory be to Allah, far removed from every imperfection.",
+            reference = "Tasbih • 33x",
+            targetCount = 33,
+            remainingCount = 33
+        ),
+        AdhkarEntity(
+            id = "evening_alhamdulillah_33",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 14,
+            title = "Tahmid — Alhamdulillah",
+            arabicText = "الْحَمْدُ لِلَّهِ",
+            transliteration = "Alhamdulillah",
+            translation = "All praise and gratitude belong solely to Allah.",
+            reference = "Tahmid • 33x",
+            targetCount = 33,
+            remainingCount = 33
+        ),
+        AdhkarEntity(
+            id = "evening_allahuakbar_33",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 15,
+            title = "Takbir — Allahu Akbar",
+            arabicText = "اللَّهُ أَكْبَرُ",
+            transliteration = "Allahu Akbar",
+            translation = "Allah is the Greatest above all things.",
+            reference = "Takbir • 33x",
+            targetCount = 33,
+            remainingCount = 33
+        ),
+        AdhkarEntity(
+            id = "evening_subhanallahi_100",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 16,
+            title = "Glorification & Praise",
+            arabicText = "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+            transliteration = "SubhanAllahi wa bihamdihi",
+            translation = "Glory be to Allah and praise Him.",
+            reference = "Sahih Muslim 2692 • 100x",
+            targetCount = 100,
+            remainingCount = 100
+        ),
+        AdhkarEntity(
+            id = "evening_istighfar_100",
+            period = AdhkarPeriod.EVENING.name,
+            sortOrder = 17,
+            title = "Seeking Forgiveness",
+            arabicText = "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ",
+            transliteration = "Astaghfirullaha wa atubu ilayh",
+            translation = "I seek Allah's forgiveness and turn to Him in repentance.",
+            reference = "Sahih al-Bukhari 6307 • 100x",
+            targetCount = 100,
+            remainingCount = 100
+        )
+    )
+}

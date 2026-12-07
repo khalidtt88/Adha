@@ -1,0 +1,6 @@
+{
+  "name": "Daily Adhkar",
+  "description": "A serene daily Morning and Evening Adhkar companion with tactile countdown counters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
